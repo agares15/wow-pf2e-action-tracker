@@ -1,38 +1,41 @@
 # Wow's PF2e Action Tracker (`wow-pf2e-action-tracker`)
 
-Módulo para **Foundry VTT (v12 – v14)** y el sistema **Pathfinder 2e** que rastrea automáticamente las **3 acciones** y **1 reacción** de personajes y enemigos durante el combate, con un HUD flotante minimalista y control total del GM.
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/workshopofwonders)
 
-## Características
+A module for **Foundry VTT (v12 – v14)** and **Pathfinder 2e** that automatically tracks **actions** and **reactions** for characters and enemies during combat, featuring a minimalist floating HUD and full GM control.
 
-- **HUD flotante independiente y movible**:
-  - Se posiciona automáticamente en el centro superior de la pantalla, desplazándose debajo de cualquier otra barra o módulo si hay solapamiento.
-  - Se puede arrastrar manualmente a cualquier parte de la pantalla (posición guardada por usuario; doble clic en el agarre para volver al centro superior).
-  - Utiliza los iconos oficiales del sistema PF2e (`OneAction.webp` y `Reaction.webp`), mostrando acciones disponibles vs. gastadas (de derecha a izquierda) y contador regresivo (`3/3` → `0/3`).
-  - Muestra el icono del token escalado según su propiedad `scale` en la escena.
-  - En el turno de otros personajes/enemigos, los jugadores ven las acciones con menor opacidad y conservan un indicador de su propia reacción disponible.
-  - Respeta la regla de metajuego de PF2e **Tokens Determine NPC Name Visibility** (mostrando `Desconocido` / `Unknown` cuando el nombre no ha sido revelado).
-- **Trackeo automático según reglas de PF2e**:
-  - **Inicio de turno**: Reinicia acciones y reacción del combatiente activo, ajustando el máximo automáticamente según condiciones y efectos activos (*Quickened / Acelerado*, *Slowed / Lentificado*, *Stunned / Aturdido*).
-  - **Ataques (*Strikes*)**, **acciones de habilidad en combate** (*Disarm*, *Demoralize*, *Recall Knowledge*, *Trip*, *Grapple*, *Feint*, *Seek*, *Battle Medicine*, etc.), **dotes/acciones** y **conjuros** (1, 2 o 3 acciones).
-  - **Reacciones**: Detecta reacciones incluso fuera de tu turno (*Aid*, *Arrest a Fall*, *Grab an Edge*, conjuros y habilidades de reacción).
-  - **Movimiento dinámico**: Calcula acciones según la velocidad del personaje/token y la distancia de la ruta/regla (`moveToken` / `updateToken`), devolviendo acciones al retroceder o usar `Ctrl+Z`, y cerrando la ventana dinámica al realizar otra acción diferente.
-- **Resaltado de casillas de movimiento**:
-  - Al pasar el cursor (*hover*) sobre el token en su turno, resalta las casillas alcanzables y se actualiza dinámicamente conforme se mueve (desactivable en la configuración del módulo).
-- **Control total del GM**:
-  - Botones `−` / `+` para quitar o agregar acciones disponibles, clic directo en cada icono de acción o reacción, `−M` / `+M` para ajustar el máximo de acciones y `↺` para reiniciar el turno.
-- **Idiomas**: Español (`es`) e Inglés (`en`).
+## Installation
 
-## Opciones de configuración
+In Foundry's Add-on Modules tab, click **Install Module** and paste this manifest URL:
 
-En *Configure Settings → Wow's PF2e Action Tracker*:
-- **Activar Action Tracker**: Activa/desactiva el módulo en el mundo.
-- **Jugadores: Mostrar HUD Solo en su Turno**: Oculta el HUD fuera del turno propio del jugador.
-- **Jugadores: Mostrar Acciones del Grupo (Party)**: Permite ver la barra durante los turnos de otros miembros del grupo.
-- **Jugadores: Mostrar Acciones de Enemigos**: Permite ver la barra durante los turnos de enemigos.
-- **Auto-trackear Ataques (Strikes)**, **Acciones de Habilidad**, **Acciones/Dotes/Conjuros** y **Movimiento del Token**.
-- **Resaltar Casillas de Movimiento** (por cliente): Activa o desactiva el highlight en el mapa al hacer hover sobre el token.
+```
+https://github.com/agares15/wow-pf2e-action-tracker/releases/download/latest/module.json
+```
 
-## Instalación
+## Features
 
-1. Copia o enlaza la carpeta `wow-pf2e-action-tracker` dentro de `Data/modules/` en tu instalación de Foundry VTT.
-2. Activa **Wow's PF2e Action Tracker** en *Manage Modules* dentro de tu mundo de Pathfinder 2e.
+- **Independent, movable floating HUD**:
+  - Automatically positions itself at the top-center of the screen, shifting below any other bar or module if there is overlap.
+  - Can be manually dragged anywhere on the screen (position saved per user).
+  - During other characters' or enemies' turns, players see actions at reduced opacity and keep an indicator for their own available reaction.
+  - Respects the PF2e metagame setting **Tokens Determine NPC Name Visibility** (displaying `Unknown` / `Desconocido` when the name has not been revealed).
+- **Automatic tracking based on PF2e rules**:
+  - **Turn start**: Resets the active combatant's actions and reaction, automatically adjusting maximum actions based on active conditions and effects (*Quickened*, *Slowed*, *Stunned*).
+  - **Strikes**, **combat skill actions** (*Disarm*, *Demoralize*, *Recall Knowledge*, *Trip*, *Grapple*, *Feint*, *Seek*, *Battle Medicine*, etc.), **feats/actions**, and **spells** (1, 2, or 3 actions).
+  - **Reactions**: Detects reactions even off-turn (*Aid*, *Arrest a Fall*, *Grab an Edge*, reaction spells, and reaction abilities).
+  - **Dynamic movement**: Calculates actions based on the character/token's speed and ruler/path distance (`moveToken` / `updateToken`), refunding actions when stepping back or using `Ctrl+Z`, and locking in the movement actions once another action is taken.
+- **Movement range highlight**:
+  - Hovering over the token on its turn highlights reachable grid squares and updates dynamically as the token moves (can be disabled in module settings).
+- **Full GM control**:
+  - `−` / `+` buttons to remove or add available actions, direct click on each action or reaction icon, `−M` / `+M` to adjust max actions, and `↺` to reset the turn.
+- **Languages**: English (`en`) and Spanish (`es`).
+
+## Configuration Options
+
+Under *Configure Settings → Wow's PF2e Action Tracker*:
+- **Enable Action Tracker**: Enables/disables the module in the world.
+- **Players: Show HUD Only on Own Turn**: Hides the HUD outside the player's own turn.
+- **Players: Show Party Members' Actions**: Allows players to see the action bar during other party members' turns.
+- **Players: Show Enemies' Actions**: Allows players to see the action bar during enemies' turns.
+- **Auto-Track Strikes & Attacks**, **Combat Skill Actions**, **Actions, Feats & Spells**, and **Token Movement**.
+- **Highlight Movement Range** (per client): Enables or disables the grid highlight when hovering over the token.
