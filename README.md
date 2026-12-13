@@ -9,7 +9,7 @@ A module for **Foundry VTT (v12 – v14)** and **Pathfinder 2e** that automatica
 In Foundry's Add-on Modules tab, click **Install Module** and paste this manifest URL:
 
 ```
-https://github.com/agares15/wow-pf2e-action-tracker/releases/download/latest/module.json
+https://github.com/agares15/wow-pf2e-action-tracker/releases/latest/download/module.json
 ```
 
 ## Features
