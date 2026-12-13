@@ -1,0 +1,265 @@
+#pf2e-action-tracker-hud {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 0;
+  overflow: visible;
+  pointer-events: none;
+  z-index: 70;
+}
+
+.pf2e-at-pill {
+  position: fixed;
+  top: var(--pf2e-at-top, 12px);
+  left: 50%;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 16px 7px 10px;
+  border-radius: 999px;
+  background: #141620;
+  border: 1.5px solid rgba(212, 175, 55, 0.45);
+  color: #f9fafb;
+  font-family: var(--font-primary, "Signika", sans-serif);
+  font-size: 14px;
+  overflow: visible;
+  pointer-events: auto;
+  user-select: none;
+}
+
+.pf2e-at-pill.is-custom-pos {
+  transform: none;
+}
+
+.pf2e-at-pill.is-dragging {
+  opacity: 0.9;
+  cursor: grabbing;
+}
+
+.pf2e-at-pill.is-own-turn {
+  border-color: #f5b942;
+}
+
+.pf2e-at-pill:not(.is-own-turn):not(.is-gm) .pf2e-at-actions,
+.pf2e-at-pill:not(.is-own-turn):not(.is-gm) .pf2e-at-reaction {
+  opacity: 0.65;
+}
+
+.pf2e-at-drag-handle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 28px;
+  cursor: grab;
+  color: rgba(255, 255, 255, 0.45);
+  border-radius: 6px;
+}
+
+.pf2e-at-drag-handle:hover {
+  color: rgba(255, 255, 255, 0.85);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.pf2e-at-drag-handle:active {
+  cursor: grabbing;
+}
+
+.pf2e-at-grip-icon {
+  width: 11px;
+  height: 18px;
+  fill: currentColor;
+}
+
+.pf2e-at-identity {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  overflow: visible;
+}
+
+.pf2e-at-avatar-wrap {
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: visible;
+}
+
+.pf2e-at-avatar {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  border: none;
+  border-radius: 0;
+  transform-origin: center center;
+  pointer-events: none;
+}
+
+.pf2e-at-name-wrap {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.pf2e-at-name {
+  max-width: 165px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.pf2e-at-turn-badge {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(245, 185, 66, 0.22);
+  border: 1px solid #f5b942;
+  color: #fde68a;
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.pf2e-at-divider {
+  width: 1px;
+  height: 22px;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.pf2e-at-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pf2e-at-pip,
+.pf2e-at-reaction-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 3px;
+  margin: 0;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  line-height: 1;
+}
+
+.pf2e-at-pip:not(.is-clickable),
+.pf2e-at-reaction-btn:not(.is-clickable) {
+  cursor: default;
+}
+
+.pf2e-at-pip.is-clickable,
+.pf2e-at-reaction-btn.is-clickable {
+  cursor: pointer;
+}
+
+.pf2e-at-icon-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border: none;
+  pointer-events: none;
+}
+
+.pf2e-at-pip.is-available {
+  background: #fff;
+  border-color: rgba(255, 255, 255, 0.2);
+  border: 1px solid;
+}
+
+.pf2e-at-pip.is-used {
+  background: #fff;
+  border-color: rgba(255, 255, 255, 0.2);
+  opacity: 0.15;
+}
+
+.pf2e-at-pip.is-used .pf2e-at-icon-action {
+  opacity: 0.5;
+}
+
+.pf2e-at-count {
+  margin-left: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.85);
+  font-variant-numeric: tabular-nums;
+}
+
+.pf2e-at-reaction-btn.is-available {
+  background: #fff;
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.pf2e-at-reaction-btn.is-used {
+  background: #fff;
+  border-color: rgba(255, 255, 255, 0.2);
+  opacity: 0.15;
+}
+
+.pf2e-at-reaction-btn.is-used .pf2e-at-icon-reaction-img {
+  opacity: 0.5;
+}
+
+.pf2e-at-own-reaction {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.pf2e-at-icon-reaction-sm-img {
+  width: 20px;
+  height: 20px;
+  padding: 2px;
+  border-radius: 5px;
+}
+
+.pf2e-at-own-reaction.is-available .pf2e-at-icon-reaction-sm-img {
+  background: #fff;
+}
+
+.pf2e-at-own-reaction.is-used .pf2e-at-icon-reaction-sm-img {
+  background: #fff;
+  border-color: rgba(255, 255, 255, 0.2);
+  opacity: 0.15;
+}
+
+.pf2e-at-gm-controls {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.pf2e-at-gm-btn {
+  height: 24px;
+  min-width: 26px;
+  padding: 0 6px;
+  margin: 0;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: #f3f4f6;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 22px;
+  cursor: pointer;
+}
+
+.pf2e-at-gm-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: #f5b942;
+}

@@ -1,0 +1,64 @@
+{
+  "PF2E_AT": {
+    "ModuleName": "Wow's PF2e Action Tracker",
+    "YourTurn": "Your Turn",
+    "Actions": "Actions",
+    "Reaction": "Reaction",
+    "ActionUsed": "Used",
+    "ActionAvailable": "Available",
+    "ReactionUsed": "Reaction Used",
+    "ReactionAvailable": "Reaction Available",
+    "MyReaction": "Your Reaction",
+    "ResetTurn": "Reset Turn",
+    "AddUsedAction": "Spend Action (+1 used)",
+    "RemoveUsedAction": "Refund Action (-1 used)",
+    "IncreaseAvailable": "Add Available Action (+1)",
+    "DecreaseAvailable": "Remove Available Action (-1)",
+    "IncreaseMax": "Increase Max Actions",
+    "DecreaseMax": "Decrease Max Actions",
+    "ToggleReaction": "Toggle Reaction",
+    "ClickPipGM": "Click to set used actions",
+    "RecentActions": "Recent tracked actions",
+    "NoActionsYet": "No actions tracked this turn",
+    "DragHandleHint": "Drag to move (double-click to reset to top-center)",
+    "UnknownCombatant": "Unknown",
+    "Settings": {
+      "Enabled": {
+        "Name": "Enable Action Tracker",
+        "Hint": "Enable automatic action tracking and the top-center HUD during combat."
+      },
+      "ShowOnlyOwnTurn": {
+        "Name": "Players: Show HUD Only on Own Turn",
+        "Hint": "If enabled, players only see the top-center HUD when it is their character's turn. If disabled, they see the active combatant's actions."
+      },
+      "ShowPartyActions": {
+        "Name": "Players: Show Party Members' Actions",
+        "Hint": "If enabled, players can see the action bar during other party members' turns."
+      },
+      "ShowEnemyActions": {
+        "Name": "Players: Show Enemies' Actions",
+        "Hint": "If enabled, players can see the action bar during enemies' turns."
+      },
+      "AutoTrackStrikes": {
+        "Name": "Auto-Track Strikes & Attacks",
+        "Hint": "Automatically spend 1 action when the active combatant rolls an attack/strike."
+      },
+      "AutoTrackSkills": {
+        "Name": "Auto-Track Combat Skill Actions",
+        "Hint": "Automatically spend 1 action on combat skill actions (Trip, Grapple, Demoralize, Feint, Seek, etc.)."
+      },
+      "AutoTrackItems": {
+        "Name": "Auto-Track Actions, Feats & Spells",
+        "Hint": "Automatically spend actions or reactions when posting PF2e action, feat, or spell cards to chat."
+      },
+      "AutoTrackMovement": {
+        "Name": "Auto-Track Token Movement",
+        "Hint": "Automatically track actions based on token movement and character speed, dynamically adjusting until another action is taken."
+      },
+      "ShowMovementHighlight": {
+        "Name": "Highlight Movement Range",
+        "Hint": "Highlight grid squares within 1 Stride action range during your turn."
+      }
+    }
+  }
+}

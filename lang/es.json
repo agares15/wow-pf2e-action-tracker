@@ -1,0 +1,64 @@
+{
+  "PF2E_AT": {
+    "ModuleName": "Wow's PF2e Action Tracker",
+    "YourTurn": "Tu Turno",
+    "Actions": "Acciones",
+    "Reaction": "Reacción",
+    "ActionUsed": "Usada",
+    "ActionAvailable": "Disponible",
+    "ReactionUsed": "Reacción Usada",
+    "ReactionAvailable": "Reacción Disponible",
+    "MyReaction": "Tu Reacción",
+    "ResetTurn": "Reiniciar Turno",
+    "AddUsedAction": "Gastar Acción (+1 usada)",
+    "RemoveUsedAction": "Devolver Acción (-1 usada)",
+    "IncreaseAvailable": "Agregar Acción Disponible (+1)",
+    "DecreaseAvailable": "Quitar Acción Disponible (-1)",
+    "IncreaseMax": "Aumentar Acciones Máximas",
+    "DecreaseMax": "Reducir Acciones Máximas",
+    "ToggleReaction": "Alternar Reacción",
+    "ClickPipGM": "Clic para ajustar acciones usadas",
+    "RecentActions": "Acciones recientes",
+    "NoActionsYet": "Sin acciones registradas este turno",
+    "DragHandleHint": "Arrastra para mover (doble clic para centrar arriba)",
+    "UnknownCombatant": "Desconocido",
+    "Settings": {
+      "Enabled": {
+        "Name": "Activar Action Tracker",
+        "Hint": "Activa el seguimiento automático de acciones y el HUD superior durante el combate."
+      },
+      "ShowOnlyOwnTurn": {
+        "Name": "Jugadores: Mostrar HUD Solo en su Turno",
+        "Hint": "Si se activa, los jugadores solo verán el HUD cuando sea el turno de su personaje. Si se desactiva, verán las acciones del combatiente activo."
+      },
+      "ShowPartyActions": {
+        "Name": "Jugadores: Mostrar Acciones del Grupo (Party)",
+        "Hint": "Si se activa, los jugadores podrán ver la barra de acciones de los demás miembros de su grupo durante el combate."
+      },
+      "ShowEnemyActions": {
+        "Name": "Jugadores: Mostrar Acciones de Enemigos",
+        "Hint": "Si se activa, los jugadores podrán ver la barra de acciones de los enemigos durante el combate."
+      },
+      "AutoTrackStrikes": {
+        "Name": "Auto-trackear Ataques (Strikes)",
+        "Hint": "Gasta 1 acción automáticamente cuando el combatiente activo realiza una tirada de ataque."
+      },
+      "AutoTrackSkills": {
+        "Name": "Auto-trackear Acciones de Habilidad",
+        "Hint": "Gasta 1 acción automáticamente en acciones de habilidad en combate (Derribar, Agarrar, Desmoralizar, Fintar, Buscar, etc.)."
+      },
+      "AutoTrackItems": {
+        "Name": "Auto-trackear Acciones, Dotes y Conjuros",
+        "Hint": "Gasta acciones o reacciones automáticamente al enviar tarjetas de acciones, dotes o conjuros de PF2e al chat."
+      },
+      "AutoTrackMovement": {
+        "Name": "Auto-trackear Movimiento del Token",
+        "Hint": "Calcula acciones automáticamente según el movimiento del token y su velocidad máxima, ajustándose dinámicamente hasta realizar otra acción."
+      },
+      "ShowMovementHighlight": {
+        "Name": "Resaltar Casillas de Movimiento",
+        "Hint": "Resalta en el mapa las casillas alcanzables con 1 acción de movimiento durante tu turno."
+      }
+    }
+  }
+}
